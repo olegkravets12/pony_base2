@@ -1,0 +1,7 @@
+body textures/body.png
+eyeball_l textures/eyeball_l.png
+eyeball_l.001 textures/eyeball_l_001.png
+hairback textures/hairback.png
+hairfront textures/hairfront.png
+horn textures/horn.png
+tail textures/tail.png
